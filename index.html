@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Slider</title>
+    </head>
+    <body>
+        <section>
+            <img class="myslides"src="cat-323262_1280.jpg" style="width:100%">
+            <img class="myslides"src="Notch.png" style="width:100%">
+        </section>
+        <script>
+            var myindex = 0;
+            carousel();
+            function carousel(){
+                var i;
+                var x = document.getElementsByClassName("myslides");
+                for(i=0; i < x.length; i++){
+                    x[i].style.display = "none";
+                }
+                myindex++;
+                if(myindex > x.length){
+                    myindex=1;
+                }
+                x[myindex-1].style.display = "block";
+                setTimeout(carousel, 2000);
+                 
+            }
+        </script>
+    </body>
+</html>
